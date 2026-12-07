@@ -5,13 +5,13 @@
 class Podplane < Formula
   desc "The official CLI for Podplane"
   homepage "https://podplane.dev"
-  version "0.18.0"
+  version "0.19.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/podplane/podplane/releases/download/v0.18.0/podplane_0.18.0_darwin_amd64.tar.gz"
-      sha256 "b0e43acfd5950e2397367879b2b0dcb6ed245a2d67948e5bac4533c3cbda2688"
+      url "https://github.com/podplane/podplane/releases/download/v0.19.0/podplane_0.19.0_darwin_amd64.tar.gz"
+      sha256 "56da66eccca753e23174b98e6093af6121911949e0a2b326befcb95c511a817a"
 
       def install
         bin.install "podplane"
@@ -19,8 +19,8 @@ class Podplane < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/podplane/podplane/releases/download/v0.18.0/podplane_0.18.0_darwin_arm64.tar.gz"
-      sha256 "733f29fc3cec83c514dfe17901e8c7edc92057aebc2ee1bf17b758e0aa23b4ad"
+      url "https://github.com/podplane/podplane/releases/download/v0.19.0/podplane_0.19.0_darwin_arm64.tar.gz"
+      sha256 "ede6b0655fb871b2475038492074b563f5f71dcd6cb8dee6ba3e8ab9c5af3f27"
 
       def install
         bin.install "podplane"
@@ -32,8 +32,8 @@ class Podplane < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/podplane/podplane/releases/download/v0.18.0/podplane_0.18.0_linux_amd64.tar.gz"
-        sha256 "0dd1eb570af43b6c308d5a8f928cc6b160b770693b7d33a507c83b8bca80c18e"
+        url "https://github.com/podplane/podplane/releases/download/v0.19.0/podplane_0.19.0_linux_amd64.tar.gz"
+        sha256 "070512107c44e0a9ac84834b860190cc961354c9c867327e99c54ca1f7f48c8e"
 
         def install
           bin.install "podplane"
@@ -43,8 +43,8 @@ class Podplane < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/podplane/podplane/releases/download/v0.18.0/podplane_0.18.0_linux_arm64.tar.gz"
-        sha256 "2f4d356c5c102df47018f7cf1b04b123c241a1e6bf69b30d0e3349176a1c07f5"
+        url "https://github.com/podplane/podplane/releases/download/v0.19.0/podplane_0.19.0_linux_arm64.tar.gz"
+        sha256 "0ded7304cfb9c1c025bd1ac59063ab415cc53f382d6e813851f12d0cdb11f3e1"
 
         def install
           bin.install "podplane"
